@@ -1,0 +1,1 @@
+Charles Babbage and Ada Lovelace made a giant step towards a modern computing approach of automation in designing the Analytical Engine; today recognized as the first steam-powered programmable computer.
